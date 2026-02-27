@@ -1,0 +1,66 @@
+
+body {
+    margin: 0;
+    padding: 10px;
+    background-color: rgb(232, 247, 253);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+
+h1 {
+    background-color: green;
+    padding: 15px;
+    border-radius: 4px;
+    color: white;
+}
+
+#container {
+    width: auto;
+    height: auto;
+    border: solid;
+    margin: auto;
+    margin-top: 20px;
+    padding: 20px;
+    padding-bottom: 30px;
+    border: none;
+    box-sizing: border-box;
+    box-shadow: rgb(30, 18, 18);
+    background-color: rgb(0, 202, 253);
+    border-radius: 5px;
+
+}
+
+#myH3 {
+    color: rgb(4, 96, 4);
+    font-size: large;
+}
+
+#btn {
+    margin: 30px;
+    padding: 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(7, 194, 7);
+}
+
+#screen {
+    width: 500px;
+    height: 100px;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#password1 , #password2 {
+    width:200px;
+    height:30px;
+    border: solid;
+    padding: 10px;
+    border: none;
+}
+
